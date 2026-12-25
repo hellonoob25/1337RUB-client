@@ -1,0 +1,27 @@
+/*
+ * Mio Client
+ * Copyright (c) IMsbDEV
+ * https://mioclient.me/
+ * Telegram: https://t.me/IMsbDEV
+ * Discord: dump3sb
+ */
+
+package dev.mio.client.events;
+
+public final class InputPressEvent extends CancellableEvent {
+   private final int code;
+   private final boolean mouse;
+
+   public boolean isMouse() {
+      return this.mouse;
+   }
+
+   public int getCode() {
+      return this.code;
+   }
+
+   public InputPressEvent(int code, boolean mouse) {
+      this.code = code;
+      this.mouse = mouse;
+   }
+}

@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "mio",
+  "version": "${version}",
+  "name": "Mio",
+  "authors": ["IMsbDEV"],
+  "contact": {
+    "homepage": "https://mioclient.me/",
+    "discord": "dump3sb",
+    "telegram": "https://t.me/IMsbDEV"
+  },
+  "icon": "assets/mio/textures/logo.png",
+  "description": "Mio Client by IMsbDEV.",
+  "environment": "client",
+  "accessWidener": "mio.accesswidener",
+  "entrypoints": {
+    "main": [
+      "dev.mio.client.MioClient"
+    ],
+    "client": [
+      "dev.mio.client.MioClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "baritone-meteor": "1.21.11-SNAPSHOT",
+    "viafabricplus": "4.4.9",
+    "entityculling": "*",
+    "sodium": "*",
+    "lithium": "*",
+    "immediatelyfast": "*",
+    "xaerominimap": "*"
+  },
+  "mixins": [
+    "mio.mixins.json"
+  ]
+}
