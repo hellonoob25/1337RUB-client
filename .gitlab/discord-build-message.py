@@ -5,7 +5,7 @@ ROLE_ID = "1568644775983456276"
 
 
 def main(mio_version, mc_version, download_url):
-    content = f"# Mio Client {mio_version} {mc_version}\n\n"
+    content = f"# Mio V2-SBDEVnightly {mio_version} {mc_version}\n\n"
     content += "Official site: https://mioclient.me/\n"
     content += "Telegram: https://t.me/IMsbDEV\n"
     content += "Discord: dump3sb"

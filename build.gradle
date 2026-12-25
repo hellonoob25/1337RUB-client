@@ -92,7 +92,7 @@ loom {
     runs {
         client {
             client()
-            name = 'Mio Source'
+            name = 'Mio V2-SBDEVnightly Source'
             runDir = 'run'
             ideConfigGenerated = true
         }

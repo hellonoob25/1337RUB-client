@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "mio",
   "version": "${version}",
-  "name": "Mio",
+  "name": "Mio V2-SBDEVnightly",
   "authors": ["IMsbDEV"],
   "contact": {
     "homepage": "https://mioclient.me/",
@@ -10,7 +10,7 @@
     "telegram": "https://t.me/IMsbDEV"
   },
   "icon": "assets/mio/textures/logo.png",
-  "description": "Mio Client by IMsbDEV.",
+  "description": "Mio V2-SBDEVnightly by IMsbDEV.",
   "environment": "client",
   "accessWidener": "mio.accesswidener",
   "entrypoints": {
